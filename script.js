@@ -48,6 +48,7 @@ function countdown() {
   document.getElementById('minutes').textContent=pad(Math.floor(ms%3600000/60000));
   document.getElementById('seconds').textContent=pad(Math.floor(ms%60000/1000));
 }
+let fireworksStarted = false
 countdown(); setInterval(countdown,1000);
 
 document.getElementById('openLetter').addEventListener('click', function() {
@@ -59,7 +60,7 @@ document.getElementById('openLetter').addEventListener('click', function() {
 });
 
 // Fireworks canvas behind the floating New Year message.
-let fireworksStarted = false;
+
 function startFireworks(){
  if(fireworksStarted)return; fireworksStarted=true;
  const canvas=document.getElementById('fireworksCanvas');

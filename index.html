@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#21142d">
+  <title>For My Lovee — New Year 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-glow glow-a"></div><div class="bg-glow glow-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#" data-home>for my lovee <span>♡</span></a>
+    <button class="music-btn" id="musicBtn" type="button"><span id="musicIcon">▶</span><span id="musicText">Play music</span></button>
+  </header>
+
+  <main>
+    <section class="screen active" id="welcome">
+      <div class="welcome-content">
+        <p class="eyebrow">A LITTLE NEW YEAR SURPRISE</p>
+        <div class="heart-orbit"><span>♡</span></div>
+        <h1>For you,<br><em>My Lovee.</em></h1>
+        <p class="subtext">Ada beberapa hal kecil yang ingin aku tunjukkan sebelum kita memulai tahun yang baru.</p>
+        <button class="primary-btn" data-go="menu">Open your surprise <span>→</span></button>
+        <p class="tiny-note">made with a little love · 2027</p>
+      </div>
+    </section>
+
+    <section class="screen" id="menu">
+      <div class="screen-heading">
+        <p class="eyebrow">YOUR LITTLE CORNER</p>
+        <h2>Choose your <em>surprise.</em></h2>
+        <p>Pilih satu ruangan untuk dibuka.</p>
+      </div>
+      <div class="room-grid">
+        <button class="room-card" data-go="memories">
+          <span class="room-icon">♡</span><strong>Our Memories</strong><small>Foto-foto kecil</small><span class="room-arrow">↗</span>
+        </button>
+        <button class="room-card" data-go="newyear">
+          <span class="room-icon">✦</span><strong>New Year</strong><small>Menyambut 2027</small><span class="room-arrow">↗</span>
+        </button>
+        <button class="room-card" data-go="song">
+          <span class="room-icon">♫</span><strong>Our Song</strong><small>Musik dan video</small><span class="room-arrow">↗</span>
+        </button>
+        <button class="room-card" data-go="letter">
+          <span class="room-icon">✉</span><strong>For My Lovee</strong><small>A little letter</small><span class="room-arrow">↗</span>
+        </button>
+        <button class="room-card" data-go="scratch">
+          <span class="room-icon">✧</span><strong>Lucky Wish</strong><small>Scratch your surprise</small><span class="room-arrow">↗</span>
+        </button>
+      </div>
+      <p class="menu-foot">Take your time. Open whichever you like. ♡</p>
+    </section>
+
+    <section class="screen room-screen" id="memories">
+      <button class="back-btn" data-go="menu">← Back to rooms</button>
+      <div class="screen-heading">
+        <p class="eyebrow">ROOM 01 · OUR MEMORIES</p><h2>Little pieces <em>of us.</em></h2>
+        <p>Beberapa potongan cerita yang ingin disimpan.</p>
+      </div>
+      <div class="gallery">
+        <figure class="polaroid tilt-left"><div class="photo-box"><img src="assets/foto-dea-1.jpg" alt="Foto Dea 1" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="placeholder" hidden>Foto Dea 1</span></div><figcaption>you, in a little moment</figcaption></figure>
+        <figure class="polaroid tilt-right"><div class="photo-box"><img src="assets/foto-dea-2.jpg" alt="Foto Dea 2" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="placeholder" hidden>Foto Dea 2</span></div><figcaption>your lovely smile</figcaption></figure>
+        <figure class="polaroid tilt-left"><div class="photo-box"><img src="assets/foto-dea-3.jpg" alt="Foto Dea 3" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="placeholder" hidden>Foto Dea 3</span></div><figcaption>a memory to keep</figcaption></figure>
+        <figure class="polaroid tilt-right"><div class="photo-box"><img src="assets/foto-dea-4.jpg" alt="Foto Dea 4" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="placeholder" hidden>Foto Dea 4</span></div><figcaption>one of my favorites</figcaption></figure>
+        <figure class="polaroid tilt-center"><div class="photo-box"><img src="assets/foto-dea-5.jpg" alt="Foto Dea 5" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="placeholder" hidden>Foto Dea 5</span></div><figcaption>just you being you</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="screen room-screen" id="newyear">
+      <button class="back-btn" data-go="menu">← Back to rooms</button>
+      <div class="newyear-content">
+        <p class="eyebrow">ROOM 02 · A NEW CHAPTER</p>
+        <h2>Goodbye 2026,<br><em>hello 2027.</em></h2>
+        <p class="subtext">Semoga tahun yang baru membawa banyak hal baik untukmu.</p>
+        <div class="countdown">
+          <div><strong id="days">00</strong><span>hari</span></div>
+          <div><strong id="hours">00</strong><span>jam</span></div>
+          <div><strong id="minutes">00</strong><span>menit</span></div>
+          <div><strong id="seconds">00</strong><span>detik</span></div>
+        </div>
+        <div class="firework-symbol">✦　·　✧　·　✦</div>
+        <p class="year-greeting" id="yearGreeting">Here's to more beautiful moments.</p>
+        <div class="midnight-surprise" id="midnightSurprise" aria-live="polite">
+          <canvas id="fireworksCanvas" aria-hidden="true"></canvas>
+          <div class="surprise-copy">
+            <p class="surprise-kicker">A NEW CHAPTER BEGINS</p>
+            <h3>Happy New Year</h3>
+            <strong class="surprise-year">2027</strong>
+            <p class="surprise-name">Sayangggkuuuu <span>♡</span></p>
+            <p class="surprise-message">Semoga tahun ini membawa lebih banyak kebahagiaan untukmu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen room-screen" id="song">
+      <button class="back-btn" data-go="menu">← Back to rooms</button>
+      <div class="screen-heading">
+        <p class="eyebrow">ROOM 03 · OUR SONG</p><h2>A moment <em>on repeat.</em></h2>
+        <p>Tekan play untuk mendengarkan musik.</p>
+      </div>
+      <div class="music-panel">
+        <div class="record">♫</div>
+        <div><strong>A little song for you</strong><small>our new year soundtrack</small></div>
+        <button class="round-play" id="roomPlayBtn" type="button">▶</button>
+      </div>
+      <div class="video-wrap">
+        <video id="coupleVideo" controls playsinline preload="metadata">
+          <source src="assets/video-dea.mp4" type="video/mp4">
+          
+        </video>
+        <p class="hint">Video kalian · bisa diputar langsung di sini</p>
+      </div>
+    </section>
+
+    <section class="screen room-screen" id="letter">
+      <button class="back-btn" data-go="menu">← Back to rooms</button>
+      <div class="letter-room">
+        <p class="eyebrow">ROOM 04 · A LITTLE LETTER</p>
+        <h2>Something <em>from my heart.</em></h2>
+        <button class="envelope" id="openLetter" type="button" aria-expanded="false">
+          <span class="envelope-heart">♡</span><span class="envelope-label">Tap to open</span>
+        </button>
+        <article class="letter-paper" id="letterPaper" hidden>
+          <span class="paper-heart">♡</span>
+          <h3>Sayanggg,</h3>
+          <p>Terimakasih mau nerima aku di akhir akhir tahun ini, selanjutnya aku pengen ngajak kamu,</p>
+          <p>Ketahun tahun selanjutnya, Aku gatau kedepannya bakal gimana yang pasti aku akan selalu mencintai kamu setiap hari.</p>
+          <p>Kalo ada apa apa selalu bilang ya sengg ke aku, kalo kamu lagi sedih ataupun kamu pengen cerita, ceritalah ke aku ya senggg.</p>
+          <p>Aku bakal berusaha selalu ada buat kamu senang atapun kamu lagi sedih.</p>
+          <P>Satu harapan aku ke kamu,Setiap dimanapun kamu berada semoga kamu selalu mengnganggap aku pacar kamu.</P>
+          <p>Dan semoga aku selalu jadi Laki laki yang selalu kamu cintai setiap harinya.</p>
+          <p>                     I LOVE YOUUUUUUU SAYANGGGGGG        </p>
+          <p class="signature">With love,<br><strong>me ♡</strong></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="screen room-screen" id="scratch">
+      <button class="back-btn" data-go="menu">← Back to rooms</button>
+      <div class="scratch-room">
+        <p class="eyebrow">ROOM 05 · A LITTLE SURPRISE</p>
+        <h2>A lucky wish <em>for you.</em></h2>
+        <p class="scratch-intro">Gosok kartu di bawah ini untuk menemukan pesan kecil dariku.</p>
+        <div class="scratch-card" id="scratchCard">
+          <div class="scratch-message"><span class="scratch-star">✦</span><p>My wish for 2027 is simple:</p><strong>more beautiful moments with you.</strong><span class="scratch-sign">Happy New Year, Sengggggg ♡</span></div>
+          <canvas id="scratchCanvas" aria-label="Gosok area kartu untuk membuka pesan"></canvas>
+        </div>
+        <p class="scratch-hint" id="scratchHint">Sentuh dan geser untuk menghapus lapisan kartu ✨</p>
+        <button class="reset-scratch" id="resetScratch" type="button">Ulangi kejutan ↻</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>one little website · one special person</footer>
+  <audio id="backgroundMusic" src="assets/musik.mp3" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
